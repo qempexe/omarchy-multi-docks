@@ -4,6 +4,13 @@ All notable changes to Multi-Docks. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [2.3.4] - 2026-12-20
+
+### Fixed
+
+- Checked with Omarchy 4.6. A screen's own bar size (thicker under a notch) is followed as
+  soon as it changes, instead of at the next check a few seconds later.
+
 ## [2.3.3] - 2026-11-08
 
 ### Fixed
@@ -133,6 +140,7 @@ All notable changes to Multi-Docks. The format follows
 - Up to 12 docks with pinned apps, live previews, auto-hide, reserved space and per-edge
   margins.
 
+[2.3.4]: https://github.com/qempexe/omarchy-multi-docks/compare/v2.3.3...v2.3.4
 [2.3.3]: https://github.com/qempexe/omarchy-multi-docks/compare/v2.3.2...v2.3.3
 [2.3.2]: https://github.com/qempexe/omarchy-multi-docks/compare/v2.3.1...v2.3.2
 [2.3.1]: https://github.com/qempexe/omarchy-multi-docks/compare/v2.3.0...v2.3.1
