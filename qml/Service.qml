@@ -660,7 +660,8 @@ Scope {
   Connections {
     target: root.shellBar
     ignoreUnknownSignals: true
-    function onBarSizesChanged() { root.barFromShell(); }
+    // a screen's own bar size (a notch makes it thicker there)
+    function onScreenBarSizesChanged() { root.barFromShell(); }
     function onBarSizeChanged() { root.barFromShell(); }
     function onPositionChanged() { root.barFromShell(); }
     function onBarHiddenChanged() { root.barFromShell(); }
