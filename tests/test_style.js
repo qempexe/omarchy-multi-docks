@@ -152,9 +152,9 @@ t("gradients can run through the theme's colors", () => {
   // saved configs: the new choices are kept, anything else (or nothing, in an older config) falls back
   assert.strictEqual(Style.clean({ gradientTo: "spectrum", outlineGradientTo: "spectrum" }).gradientTo, "spectrum")
   assert.strictEqual(Style.clean({ outlineGradientTo: "palette" }).outlineGradientTo, "palette")
-  assert.strictEqual(Style.clean({ outlineGradientTo: "rainbow" }).outlineGradientTo, "lighter")
+  assert.strictEqual(Style.clean({ outlineGradientTo: "rainbow" }).outlineGradientTo, "spectrum")
   assert.strictEqual(Style.clean({ gradientTo: "palette" }).gradientTo, "palette")
-  assert.strictEqual(Style.clean({}).outlineGradientTo, "lighter")
+  assert.strictEqual(Style.clean({}).outlineGradientTo, "spectrum")
   // a bad theme color is ignored, not drawn
   const bad = Style.params(Object.assign({}, base, { gradientTo: "spectrum" }), Object.assign({}, PAL, { spectrum: ["nope", 5, "#12"] }), 300, 90, 11, {})
   assert.ok(bad.fillStops.length >= 3)
